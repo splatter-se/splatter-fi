@@ -3,7 +3,7 @@ import { captureFirstTouch, markSignupPending, track } from "../lib/analytics";
 import { setupPrivacyDialog } from "./privacy";
 import { setupMeasurement, measurementAllowed } from '../lib/measurement';
 import { demandRequest, saveProof, clearProof } from '../lib/demand-api';
-import { experiment, offerReady } from '../config/experiment';
+import { experiment, showResearchOffer } from '../config/experiment';
 import { siteConfig } from '../config/site';
 
 const form = document.querySelector<HTMLFormElement>("[data-signup-form]");
@@ -19,9 +19,9 @@ setupPrivacyDialog();
 document.addEventListener('splatter:measurement-choice', () => {
   attribution = captureFirstTouch();
   void track('finland_landing_view');
-  if (offerReady) void track('finland_offer_view');
+  if (showResearchOffer) void track('finland_offer_view');
 });
-if (offerReady) void track('finland_offer_view');
+if (showResearchOffer) void track('finland_offer_view');
 
 document.querySelectorAll<HTMLInputElement>("[data-attribution-field]").forEach((field) => {
   const key = field.dataset.attributionField as keyof typeof attribution | undefined;

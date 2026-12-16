@@ -1,6 +1,6 @@
 import { siteConfig } from "../config/site";
 import { measurementAllowed } from './measurement';
-import { experiment, offerReady } from '../config/experiment';
+import { experiment, showResearchOffer } from '../config/experiment';
 
 export const FINLAND_EVENTS = [
   "finland_landing_view",
@@ -106,7 +106,7 @@ export async function track(
   const payload = {
     eventId: crypto.randomUUID(),
     measurementConsent: true,
-    offerVersion: offerReady ? experiment.offerVersion : null,
+    offerVersion: showResearchOffer ? experiment.offerVersion : null,
     event: name,
     occurredAt: new Date().toISOString(),
     sessionId: getSessionId(),

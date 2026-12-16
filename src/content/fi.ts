@@ -1,8 +1,8 @@
 export const fi = {
   meta: {
-    homeTitle: "Splatter Suomi — kauhun suoratoistopalvelu suunnitteilla Suomeen",
+    homeTitle: "Splatter Suomi — kauhun suoratoistopalvelun ennakkoavaus",
     homeDescription:
-      "Splatter on Ruotsissa toimiva kauhun, trillerien ja kulttielokuvien suoratoistopalvelu. Liity Suomen odotuslistalle ja auta meitä suunnittelemaan palvelua.",
+      "Splatter on Ruotsissa toimiva kauhun, trillerien ja kulttielokuvien suoratoistopalvelu. Liity Suomen odotuslistalle ja saat tiedon, kun palvelu avautuu.",
     thankYouTitle: "Kiitos — Splatter Suomen odotuslista",
     thankYouDescription:
       "Kiitos, että liityit Splatterin Suomen odotuslistalle. Auta meitä palvelun suunnittelussa kolmella nopealla vastauksella.",
@@ -21,17 +21,17 @@ export const fi = {
   landing: {
     offerSummary: "Rajaton pääsy satoihin huolella valittuihin elokuviin.",
     skip: "Siirry odotuslistalle",
-    eyebrow: "Suomeen laajentamista suunnitellaan",
+    eyebrow: "Ennakkoavaus Suomessa",
     headingBeforeBreak: "Kauhu saapuu",
     headingAfterBreak: "Suomeen.",
     lede:
-      "Splatter on Ruotsissa toimiva kauhuun, trillereihin ja kulttielokuviin keskittyvä suoratoistopalvelu. Selvitämme mahdollisuutta laajentua Suomeen — liity odotuslistalle ja auta meitä kehittämään suomalaisille kauhun ystäville sopivaa palvelua.",
+      "Splatter on Ruotsissa toimiva kauhuun, trillereihin ja kulttielokuviin keskittyvä suoratoistopalvelu. Suomen odotuslista on auki. Liity listalle, niin saat tiedon, kun palvelu avautuu. Tilaukset ja katselu eivät ole vielä käytössä.",
     genresLabel: "Splatterin painopisteet",
     genres: ["Kauhu", "Trillerit", "Kulttielokuvat"],
-    cardKicker: "Auta meitä kehittämään Suomen palvelua",
+    cardKicker: "Splatterin ennakkoavaus",
     formHeading: "Liity Suomen odotuslistalle.",
     formDescription:
-      "Saat muutaman viestin vuodessa Suomeen laajentumisen suunnittelusta, lyhyitä kyselyitä ja mahdollisuuden osallistua palvelun kehittämiseen.",
+      "Saat tietoa palvelun avaamisesta Suomessa, lyhyitä kyselyitä ja mahdollisia kutsuja käyttäjätesteihin.",
     emailLabel: "Sähköpostiosoite",
     emailPlaceholder: "sinä@esimerkki.fi",
     honeypotLabel: "Jätä tämä kenttä tyhjäksi",
@@ -55,7 +55,7 @@ export const fi = {
     aboutHeadingAfterBreak: "kauhun ystäville.",
     aboutBody:
       "Ruotsissa Splatter kokoaa yhteen kauhun, trillerien ja kulttielokuvan eri suuntaukset. Käsin kuratoitu valikoima ulottuu lajityypin klassikoista uusiin kansainvälisiin löytöihin — katsojille, jotka etsivät muutakin kuin valtavirtaa.",
-    aboutNote: "Suomen palvelua suunnitellaan parhaillaan.",
+    aboutNote: "Ilmoittautuminen on maksutonta. Katselu avataan myöhemmin.",
     proofKicker: "Ruotsin palvelusta",
     proofHeading: "Näin Splatter toimii Ruotsissa.",
     proofDescription:

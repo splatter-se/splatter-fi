@@ -1,8 +1,8 @@
 ---
-import { experiment, monthlyPrice, offerReady } from '../config/experiment';
+import { experiment, monthlyPrice, showResearchOffer } from '../config/experiment';
 import { fi } from '../content/fi';
 ---
-{offerReady && (
+{showResearchOffer && (
   <section class="test-offer" aria-labelledby="offer-title" data-offer-version={experiment.offerVersion}>
     <p class="card-kicker">{fi.offer.kicker}</p>
     <h2 id="offer-title">{fi.offer.heading}</h2>

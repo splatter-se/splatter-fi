@@ -21,10 +21,10 @@ const [home, thankYou, copy, config, landingScript, thankYouScript, analytics, s
     read("../docs/finland-mailchimp-copy.md"),
   ]);
 
-test("uses honest, centrally managed Finland planning copy", () => {
+test("uses honest, centrally managed Finnish soft launch copy", () => {
   assert.match(copy, /Kauhu saapuu/);
-  assert.match(copy, /Suomeen laajentamista suunnitellaan/);
-  assert.match(copy, /Selvitämme mahdollisuutta laajentua Suomeen/);
+  assert.match(copy, /Ennakkoavaus Suomessa/);
+  assert.match(copy, /Tilaukset ja katselu eivät ole vielä käytössä/);
   assert.doesNotMatch(copy, /Pian Suomessa|nyt pian|lanseeraamme pian/i);
   assert.match(home, /import \{ fi \} from "\.\.\/content\/fi"/);
 });

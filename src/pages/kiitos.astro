@@ -4,7 +4,7 @@ import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import { fi } from "../content/fi";
 import { siteConfig } from "../config/site";
-import { experiment, monthlyPrice, offerReady } from '../config/experiment';
+import { experiment, monthlyPrice, showResearchOffer } from '../config/experiment';
 import MeasurementChoice from '../components/MeasurementChoice.astro';
 import "../styles/global.css";
 ---
@@ -58,7 +58,7 @@ import "../styles/global.css";
             <h1 id="thank-title">{fi.thankYou.heading}</h1>
             <p class="thank-lede">{fi.thankYou.lede}</p>
           </header>
-          {offerReady && (
+          {showResearchOffer && (
             <form class="survey-card" data-intent-form hidden data-offer-version={experiment.offerVersion}>
               <h2>{fi.thankYou.intent.heading}</h2>
               <p class="offer-price">{monthlyPrice}<span>{fi.offer.priceSuffix}</span></p>
