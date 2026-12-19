@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Vahvista kirjautuminen | Splatter</title>
+    <script is:inline>
+      (() => {
+        const token = new URLSearchParams(location.hash.slice(1)).get("token");
+        history.replaceState(null, "", location.pathname);
+        if (location.origin === "https://splatter.fi" && /^[A-Za-z0-9_-]{20,200}$/.test(token || "")) {
+          location.replace("https://fi.splatter.watch/logga-in/verifiera#token=" + token);
+        }
+      })();
+    </script>
+  </head>
+  <body><a href="https://fi.splatter.watch/koppla">Pyydä uusi kirjautumislinkki</a></body>
+</html>
