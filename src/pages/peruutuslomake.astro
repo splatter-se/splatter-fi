@@ -1,0 +1,12 @@
+---
+import SupportPage from "../components/SupportPage.astro";
+
+const fields = ["Peruutettava palvelu tai sisältö", "Sopimuksen tekopäivä", "Nimi", "Osoite", "Päivämäärä", "Allekirjoitus paperilomakkeessa"];
+---
+<SupportPage title="Peruuttamislomake">
+  <p>Voit käyttää tätä mallia, jos haluat ilmoittaa, että peruutat Splatterin kanssa tekemäsi sopimuksen. Voit myös kirjoittaa vapaamuotoisen ilmoituksen.</p>
+  <p>Vastaanottaja on Niche en scène AB, Raketgatan 5, 413 20 Göteborg, Ruotsi. Voit lähettää ilmoituksen osoitteeseen <a class="text-link" href="mailto:support@splatter.se">support@splatter.se</a>.</p>
+  <p>Ilmoitan, että peruutan seuraavaa palvelua tai sisältöä koskevan sopimuksen:</p>
+  <dl>{fields.map(field => <div><dt>{field}</dt><dd aria-hidden="true"></dd></div>)}</dl>
+  <p><a class="text-link" href="https://www.kkv.fi/kuluttaja-asiat/verkkokauppa/peruuttamisoikeus-verkkokaupassa/">Lisätietoa peruuttamisoikeudesta (KKV)</a></p>
+</SupportPage>
