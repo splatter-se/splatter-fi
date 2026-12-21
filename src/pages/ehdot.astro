@@ -1,0 +1,29 @@
+---
+import SupportPage from "../components/SupportPage.astro";
+---
+<SupportPage title="Käyttöehdot">
+  <p id="terms-status" role="status">Voimassa olevat käyttöehdot ladataan.</p>
+  <div id="terms-document" hidden></div>
+  <noscript><p>Ota JavaScript käyttöön nähdäksesi voimassa olevat käyttöehdot.</p></noscript>
+</SupportPage>
+
+<script>
+  import { loadPublishedTerms, renderTerms } from "../scripts/published-terms";
+
+  const status = document.getElementById("terms-status");
+  const content = document.getElementById("terms-document");
+  if (status && content) {
+    loadPublishedTerms(new URL(location.href)).then(terms => {
+      if (!terms) {
+        status.textContent = "Pyydettyjä käyttöehtoja ei ole julkaistu.";
+        return;
+      }
+
+      content.replaceChildren(renderTerms(terms, document));
+      status.hidden = true;
+      content.hidden = false;
+    }).catch(() => {
+      status.textContent = "Käyttöehtojen lataaminen ei onnistunut. Yritä myöhemmin uudelleen.";
+    });
+  }
+</script>
