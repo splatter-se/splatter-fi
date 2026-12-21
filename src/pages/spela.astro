@@ -1,0 +1,30 @@
+---
+import SiteHeader from "../components/SiteHeader.astro";
+import "../styles/global.css";
+
+const filmCatalogue = "https://fi.splatter.watch/filmer#";
+---
+
+<!doctype html>
+<html lang="fi-FI">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content={`0;url=${filmCatalogue}`} />
+    <title>Elokuvat | Splatter Suomi</title>
+  </head>
+  <body class="thank-page">
+    <div class="page-shell">
+      <SiteHeader />
+      <main class="thank-main">
+        <div class="thank-backdrop" aria-hidden="true"></div>
+        <div class="thank-unverified">
+          <h1>Elokuvat</h1>
+          <a class="text-link" href={filmCatalogue}>Avaa Splatterin elokuvavalikoima</a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
